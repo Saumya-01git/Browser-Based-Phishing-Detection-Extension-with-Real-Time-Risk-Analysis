@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Phishing Detector</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+  <div class="card">
+    <h2>🔐 Phishing URL Detector</h2>
+
+    <div class="site-box">
+      <span class="label">Current Website</span>
+      <p id="url"></p>
+    </div>
+
+    <div id="result" class="status"></div>
+    <p id="explain"></p>
+
+    <ul id="reasons"></ul>
+
+    <small class="note">
+      Heuristic analysis – results may not be 100% accurate.
+    </small>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Phishing URL Detector",
+  "version": "1.2",
+  "description": "Detects suspicious websites using heuristic analysis",
+  "permissions": ["tabs"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
